@@ -10,10 +10,10 @@
  * GNU General Public License for more details.
  */
 
-    #include "msm8909.dtsi"
-    #include "msm8909-pinctrl.dtsi"
-    #include "msm8909-regulator.dtsi"
-    #include "msm8909-memory-pstore.dtsi"
+#include "../qcom/msm8909.dtsi"
+#include "../qcom/msm8909-pinctrl.dtsi"
+#include "../qcom/msm8909-regulator.dtsi"
+#include "msm8909-memory-pstore.dtsi"
     
     
 &soc {
@@ -275,8 +275,9 @@
 		qcom,rpull-up-kohm = <100>;
 		qcom,vref-batt-therm = <1800000>;
 
-		#include "batterydata-bv-t3g-sdi.dtsi"
-		#include "batterydata-bv-t3g-lgc.dtsi"
+		#include "batterydata-bv-t3g.dtsi"
+		//#include "batterydata-bv-t3g-sdi.dtsi"
+		//#include "batterydata-bv-t3g-lgc.dtsi"
 	};
 };
 
@@ -402,6 +403,8 @@
 		ak,auto-report;
 	};
 };
+
+#include "dsi-panel-tequila-720p-video.dtsi"
 
 &mdss_mdp {
 	qcom,mdss-pref-prim-intf = "dsi";
