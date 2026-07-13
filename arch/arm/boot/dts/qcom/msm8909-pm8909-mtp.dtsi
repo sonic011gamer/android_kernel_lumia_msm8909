@@ -107,7 +107,7 @@
 };
 
 &spk_vreg {
-	status = "okay";
+	status = "disabled"; //enable when i figure out how to make audio work
 };
 
 &pm8909_conga_dig {

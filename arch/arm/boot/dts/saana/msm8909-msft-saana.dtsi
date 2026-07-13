@@ -233,7 +233,6 @@
 							&vdd_spkdrv_sus>;
 		pinctrl-3 = <&cdc_pdm_lines_act &cross_conn_det_act
 							&vdd_spkdrv_act>;
-		qcom,cdc-us-euro-gpios = <&msm_gpio 97 0>;
 		asoc-platform = <&pcm0>, <&pcm1>, <&pcm2>, <&voip>, <&voice>,
 				<&loopback>, <&compress>, <&hostless>,
 				<&afe>, <&lsm>, <&routing>, <&lpa>,
